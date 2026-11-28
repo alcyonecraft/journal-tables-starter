@@ -20,6 +20,7 @@ python3 make_ml_table_lite.py
 Need **Clinical Table 1** (parametric/non-parametric continuous + categorical P values), **Univariable / Multivariable Regression Tables**, subtle proposed-row tinting (`#F2F3F5`), and **simultaneous Word (`.docx`) standard three-line table export**?
 
 - **Alcyone Journal Three-Line Tables Kit**: https://alcyonecraft.gumroad.com/l/journal-tables-kit?utm_source=github&utm_medium=readme&utm_campaign=a5_starter
-- **Alcyone Complete Researcher Suite (5-in-1 Bundle)**: https://alcyonecraft.gumroad.com/l/complete-researcher-suite?utm_source=github&utm_medium=readme&utm_campaign=a5_bundle
+- **Alcyone Complete Researcher Suite (7-in-1 Bundle · $69)**: https://alcyonecraft.gumroad.com/l/complete-researcher-suite?utm_source=github&utm_medium=readme&utm_campaign=a5_bundle
 - **All Alcyone Research Suites**: https://alcyonecraft.gumroad.com/?utm_source=github&utm_medium=readme&utm_campaign=a5_storefront
+- **Free Browser Utilities (De-AI Linter & 7 pt Font Calibrator)**: https://alcyonecraft.github.io/tools.html?utm_source=github&utm_medium=readme&utm_campaign=a5_tools
 - Use code **`GITHUB20`** at checkout for an extra **20% off** (`LAUNCH20` also active).
