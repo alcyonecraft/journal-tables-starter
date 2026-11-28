@@ -2,6 +2,8 @@
 
 Zero-boilerplate Python helper to turn `pandas` benchmark results into LaTeX `booktabs` tables with `$\uparrow$` / `$\downarrow$` direction headers and automatic per-column best (`\textbf`) / second-best (`\underline`) formatting.
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/alcyonecraft/journal-tables-starter/blob/main/notebooks/02_automated_latex_booktabs_tables_from_pandas.ipynb)
+
 ![Journal Tables Preview](assets/A5_preview_tables.png)
 
 ## Included in This Free Starter
