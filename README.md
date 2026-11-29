@@ -1,5 +1,7 @@
 # Alcyone Journal Tables Starter (Free MIT Edition)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24644467.svg)](https://doi.org/10.5281/zenodo.24644467)
+
 Zero-boilerplate Python helper to turn `pandas` benchmark results into LaTeX `booktabs` tables with `$\uparrow$` / `$\downarrow$` direction headers and automatic per-column best (`\textbf`) / second-best (`\underline`) formatting.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/alcyonecraft/journal-tables-starter/blob/main/notebooks/02_automated_latex_booktabs_tables_from_pandas.ipynb)
