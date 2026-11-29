@@ -1,0 +1,19 @@
+{
+  "title": "Alcyone Journal Three-Line Tables Starter: Automated LaTeX booktabs Helper",
+  "upload_type": "software",
+  "license": "MIT",
+  "description": "Zero-boilerplate Python helper transforming pandas benchmark results into LaTeX booktabs tables with direction arrows and automatic per-column best/second-best highlights. Full suite and browser tools: https://alcyonecraft.pages.dev/",
+  "keywords": [
+    "latex",
+    "booktabs",
+    "pandas",
+    "scientific-tables",
+    "python"
+  ],
+  "creators": [
+    {
+      "name": "Alcyone",
+      "affiliation": "Alcyone Research Craft"
+    }
+  ]
+}
